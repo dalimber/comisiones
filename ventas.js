@@ -1,5 +1,6 @@
 const VENTAS_BASE = 5;
-function calcularComision(numeroVentas, precioProducto) {
+function calcularComision(numeroVentas, precioProducto) 
+{
     let comision = 0;
     if (numeroVentas > VENTAS_BASE) {
         let ventasExtras = numeroVentas - VENTAS_BASE;
@@ -8,6 +9,10 @@ function calcularComision(numeroVentas, precioProducto) {
     return comision;
 }
 function calcular() {
+    if(validarVentas()==false)
+    {
+        return;
+    }
     //RECUPERAR PROPIEDADES DE CAJAS DE TEXTO
     /*let cmpSueldoBase= document.getElementById("txtSueldoBase");
     let cmpVentas= document.getElementById("txtVentas");
@@ -36,6 +41,15 @@ function calcular() {
     let cmpSpSueldoBase = mostrarTextoSp("spSueldoBase",sueldoBaseFlt);
     let cmpSpComision = mostrarTextoSp("spComision",comision);
     let cmpSpTotal = mostrarTextoSp("spTotal",total);
-
-
+}
+function validarVentas() 
+{
+        let numeroVentasStr=recuperarTexto("txtVentas");
+    if (numeroVentasStr.length>5) 
+        {alert("Maximo 5 caracteres")
+            return false;
+        } 
+        else 
+            {return true;}
+    
 }
