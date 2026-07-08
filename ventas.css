@@ -233,3 +233,111 @@ span{
     }
 
 }
+/*----------------------------------------------------
+  Contenedor del mensaje de error
+----------------------------------------------------*/
+.mensajeError{
+
+    /* Posiciona el mensaje respecto al input */
+    position:absolute;
+
+    /* Lo ubica al lado derecho */
+    left:105%;
+
+    /* Centrado verticalmente */
+    top:50%;
+    transform:translateY(-50%);
+
+    /* Color rojo elegante */
+    color:#d32f2f;
+
+    /* Texto en cursiva */
+    font-style:italic;
+
+    /* Tamaño pequeño */
+    font-size:13px;
+
+    /* Fondo semitransparente */
+    background:rgba(255,255,255,.80);
+
+    /* Espaciado interno */
+    padding:6px 10px;
+
+    /* Bordes redondeados */
+    border-radius:10px;
+
+    /* Línea lateral roja */
+    border-left:3px solid #d32f2f;
+
+    /* Evita que el texto salte de línea */
+    white-space:nowrap;
+
+    /* Sombra muy suave */
+    box-shadow:0 4px 12px rgba(0,0,0,.10);
+
+    /* Aparece suavemente */
+    opacity:0;
+
+    /* No recibe clics */
+    pointer-events:none;
+
+    /* Animación elegante */
+    transition:.25s ease;
+}
+
+
+/* Estado visible */
+.mensajeError.visible{
+
+    opacity:1;
+
+}
+
+
+/* El padre del input servirá como referencia */
+.inputValidacion{
+
+    position:relative;
+
+    display:inline-block;
+
+}
+/*----------------------------------------------------
+  Input con error
+----------------------------------------------------*/
+.inputError{
+
+    /* Borde rojo */
+    border:2px solid #d32f2f !important;
+
+    /* Brillo rojo muy sutil */
+    box-shadow:0 0 8px rgba(211,47,47,.18);
+
+    /* Transición elegante */
+    transition:.25s;
+
+}
+/*----------------------------------------------------
+  Input correcto
+----------------------------------------------------*/
+.inputCorrecto{
+
+    /* Verde elegante */
+    border:2px solid #43a047 !important;
+
+    /* Brillo suave */
+    box-shadow:0 0 8px rgba(67,160,71,.18);
+
+    transition:.25s;
+
+}
+/* Botón deshabilitado */
+#btnCalcularComi:disabled{
+
+    opacity:.55;
+
+    cursor:not-allowed;
+
+    filter:grayscale(.25);
+
+}

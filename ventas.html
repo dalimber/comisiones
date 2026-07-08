@@ -13,15 +13,21 @@
         <h1>Calculadora de Comisiones</h1>
 
         <label>Salario Base:</label>
-        <input type="text" id="txtSueldoBase">
+        <div class="inputValidacion">
+        <input type="text" id="txtSueldoBase" onblur="validarNumero(this)">
+        </div>
 
         <label>Número de ventas:</label>
-        <input type="text" id="txtVentas" onblur="validarVentas()">
+        <div class="inputValidacion">
+        <input type="text" id="txtVentas" onblur="validarNumero(this)">
+        </div>
 
         <label>Precio del producto:</label>
-        <input type="text" id="txtPrecio">
+        <div class="inputValidacion">
+        <input type="text" id="txtPrecio" onblur="validarNumero(this)">
+        </div>
 
-        <button onclick="calcular()">Calcular Comisión</button>
+        <button id="btnCalcularComi" onclick="calcular()" disabled>Calcular Comisión</button>
 
         <h2>Resultados</h2>
         <p>Salario Base: <span id="spSueldoBase"></span></p>
