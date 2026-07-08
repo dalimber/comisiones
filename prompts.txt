@@ -1,0 +1,17 @@
+Prompt1:
+Quiero que seas un excelente agente full stack, tanto en la parte de diseño grafico como de codificacion.
+Quiero validar inputs en javascript.
+Reglas:
+1. mostrar el mensaje hacia un lado del input, como una burbuja de dialogo semitransparente (no usar alert()).
+2.El mensaje debe mostrarse en color rojo y en cursiva.
+3.El despliegue de este mensaje debe verse sutil, elegante y poco invasivo al usuario.
+Validaciones:
+-Solo se debe ingresar numeros.
+-Maximo 5 digitos.
+-No puede estar vacio
+Condiciones tecnicas:
+-Usar los mismo id de los componentes, no puedes modificarlos:"txtSueldoBase","txtVentas","txtPrecio".
+-Usar el evento onblur para validar cuando el usuario salga del input.
+Dame las indicaciones de que partes debo agregar o modificar en mis archivos HTML,CSS Y JS; no me des todo el codigo, solo las partes puntuales, ademas agrega comentarios que detallen que se hace en cada linea de codigo para comprender que realizaste.
+Prompt2:
+Quisiera agregar que los inputs tengan un borde rojo cuando aparezca la alertas de error dando entender al usuario que la informacion ingresada es incorrecta, ademas quiero que el boton con el id "btnCalcularComi" que utilizo para ejecutar la funcion principal se active una vez todos los campos esten correctamente validados
